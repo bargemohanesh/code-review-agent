@@ -1,0 +1,8 @@
+2025-11-28 17:30:10,130 - CodeReviewAgent - INFO - Agent 'Orchestrator' started for repo: test_repo
+2025-11-28 17:30:10,170 - CodeReviewAgent - INFO - Agent 'CodeParser' completed in 0.04s
+2025-11-28 17:30:12,968 - CodeReviewAgent - INFO - Agent 'ChangeAnalyzer' completed in 2.80s
+2025-11-28 17:30:16,030 - CodeReviewAgent - INFO - Agent 'SecurityAgent' completed in 3.06s
+2025-11-28 17:30:19,937 - CodeReviewAgent - INFO - Agent 'QualityAgent' completed in 3.91s
+2025-11-28 17:30:23,228 - CodeReviewAgent - INFO - Agent 'ReportGenerator' completed in 3.29s
+2025-11-28 17:30:23,228 - CodeReviewAgent - INFO - Session saved for: test_repo
+2025-11-28 17:30:23,231 - CodeReviewAgent - INFO - Agent 'Orchestrator' completed in 13.10s
